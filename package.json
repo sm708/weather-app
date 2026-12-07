@@ -1,0 +1,20 @@
+{
+  "name": "web125-weather-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "deploy": "sh deploy.sh"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.0",
+    "core-js": "^3.37.0",
+    "vue": "^3.4.0",
+    "vue-chartjs": "^5.3.0",
+    "vue-router": "^4.3.0"
+  },
+  "devDependencies": {
+    "@vue/cli-service": "^5.0.8"
+  }
+}
